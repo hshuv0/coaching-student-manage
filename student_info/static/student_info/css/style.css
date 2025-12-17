@@ -1,0 +1,158 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Color Variables */
+:root {
+    --orange: #f57c00;
+    /* 60% main */
+    --navy: #1a237e;
+    /* 30% secondary */
+    --beige: #f5f5dc;
+    /* accent */
+    --gray: #eeeeee;
+    /* accent */
+    --white: #ffffff;
+    --green: #45ad2b;
+}
+
+/* Body */
+body {
+    background-color: var(--gray);
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: var(--orange);
+    color: var(--white);
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: var(--white);
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    background-color: var(--white);
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.beige-bg {
+    background-color: var(--beige);
+}
+
+h2 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+/* Form */
+.student-form {
+    max-width: 400px;
+}
+
+.student-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.student-form input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.student-form button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background-color: var(--orange);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.student-form button:hover {
+    background-color: #e06f00;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+}
+
+table th {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table img {
+    border-radius: 50%;
+}
+
+/* Buttons */
+button.view {
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+button.edit {
+    background-color: var(--orange);
+    color: var(--white);
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+button.delete {
+    background-color: #c62828;
+    color: var(--white);
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

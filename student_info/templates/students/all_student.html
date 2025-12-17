@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+
+{% block title %}
+    All Student - Bright Future
+{% endblock title %}
+    
+
+
+{% block content %}
+
+    <section id="all-student" class="section">
+        <h2>All Students</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Profile Picture</th>
+                    <th>Name</th>
+                    <th>Phone</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            
+            {% for student in students  %}
+                
+            <tbody>
+                <tr>
+                    <td><img src="{{ student.image.url }}" alt="profile picture" width="50px"></td>
+                    <td>{{student.name}}</td>
+                    <td>{{student.contact}}</td>
+                    <td>
+                        <button class="view">View</button>
+                        <button class="edit">Edit</button>
+                        <button class="delete">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+
+            {% endfor %}
+        </table>
+    </section>
+
+{% endblock content %}
